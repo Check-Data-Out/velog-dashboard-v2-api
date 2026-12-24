@@ -1,5 +1,7 @@
 # Velog Dashboard Project
 
+> **Velog Dashboard의 서비스 종료 시각은 2026년 12월 31일 밤 11시입니다.** 이 저장소의 코드는 기록으로 남겨 둡니다.
+
 - Velog dashboard V2 백엔드, API 서버
 - **_`node 20+`_**
 
